@@ -1,16 +1,12 @@
 name: Sample List Generator
-on:
-  push:
-    branches:
-      - main
-
+on: push
 defaults:
   run:
     working-directory: ./.repo/sample-list-generator
 
 jobs:
   generate:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 

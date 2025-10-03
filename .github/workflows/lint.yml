@@ -2,10 +2,10 @@ name: CI
 on: [push, pull_request]
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - name: Install modules
-      run: npm ci
-    - name: Run ESLint
-      run: npm run lint 
+      - uses: actions/checkout@v4
+      - name: Install modules
+        run: npm ci
+      - name: Run ESLint
+        run: npm run lint
